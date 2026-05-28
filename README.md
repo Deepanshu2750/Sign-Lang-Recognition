@@ -206,9 +206,9 @@ Each recognized gesture is **spoken aloud** once confidence exceeds the threshol
 
 ## 👨‍💻 Author
 
-**Vikram Madhad**
+**Deepanshu**
 B.Tech CSE (AI/ML), Bennett University
-Email: [[vikrammadhad@gmail.com](mailto:vikrammadhad@gmail.com)]
+Email: [[deepanshu3168@gmail.com](mailto:deepanshu3168@gmail.com)]
 Project developed for **Sign Language Recognition using CNN**
 
 ---
